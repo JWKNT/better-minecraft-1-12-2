@@ -11,7 +11,6 @@ main.page { width: var(--site-frame-width); margin-inline: auto; padding-top: 2r
 .gallery figure { margin: 0; }
 .gallery .wide { grid-column: 1 / -1; }
 .gallery img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
-.site-footer { width: var(--site-frame-width); }
 .gallery figcaption { margin-top: .45rem; color: var(--muted); font: var(--text-meta)/1.45 var(--ui, var(--serif)); }
 @media (max-width: 60rem) {
   .intro { grid-template-columns: minmax(0, 1fr); }
