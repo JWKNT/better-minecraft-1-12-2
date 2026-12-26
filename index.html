@@ -16,7 +16,7 @@
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
 <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261108-justify">
-<link rel="stylesheet" href="assets/page.css?v=20261112b">
+<link rel="stylesheet" href="assets/page.css?v=20261225">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the page</a>
@@ -26,34 +26,42 @@
     <h1 class="site-title">Better 1.12.2</h1>
   </div>
   <nav aria-label="Page links">
-    <a href="https://github.com/JWKNT/better-minecraft-1-12-2/releases/latest/download/better112-0.1.7.jar">Download</a>
+    <a href="#multiplayer">Multiplayer</a>
+    <a href="#features">Features</a>
     <a href="#pictures">Pictures</a>
     <span class="site-utility-pair"><a class="site-home" href="https://jehlp.net/" aria-label="Home — jehlp.net" title="Home — jehlp.net"><span aria-hidden="true">✳</span></a><button class="theme-toggle" type="button" data-theme-toggle aria-label="Use dark theme"></button></span>
   </nav>
 </header>
 
 <main id="main" class="page">
-<div class="intro">
-<div class="prose">
-<p>Better 1.12.2 is one Forge mod for Minecraft 1.12.2. It adds the convenience, the appearance and the frame rate of modern Minecraft and modern modpacks to 1.12.2. Most large expert packs still use that version. The mod was made for Divine Journey 2, but it also works in other 1.12.2 packs. Each connection to another mod stops when that mod is not installed.</p>
+<div class="columns introduction">
+  <div class="prose">
+    <p>Better 1.12.2 brings modern Minecraft terrain, textures and video settings to older modpacks. It began with Divine Journey 2 and works with other Minecraft 1.12.2 packs. Each integration runs only if you have the corresponding mod.</p>
 
-<p>Download <a href="https://github.com/JWKNT/better-minecraft-1-12-2/releases/latest/download/better112-0.1.7.jar">better112-0.1.7.jar</a> and put it in the <code>mods</code> folder of the game. The mod needs Forge 14.23.5.2860 or later. The Video Settings screen shows the settings for each feature.</p>
+    <p>Use Forge 14.23.5.2860 or later. Put the Better 1.12.2 jar in the game’s <code>mods</code> folder. You can adjust each feature in Video Settings.</p>
+    <a class="download" href="https://github.com/JWKNT/better-minecraft-1-12-2/releases/latest/download/better112-0.1.7.jar">Download <code>better112-0.1.7.jar</code></a>
+  </div>
+  <figure><a href="assets/pictures/terrain.jpg"><img src="assets/pictures/terrain.jpg" width="1280" height="720" alt="Snowy peaks and green valleys in a Modern Terrain world"></a><figcaption>Modern Terrain</figcaption></figure>
+</div>
 
-<p>The mod works in single player and on servers. A player with the mod can join any server. A server with the mod has the new blocks, the new biomes, Modern Terrain and the <code>/locatebiome</code> command. Each player on that server must have the same version of the mod and the same two modern jars as the server. The <a href="https://github.com/JWKNT/better-minecraft-1-12-2#readme">documentation</a> gives the steps for a server.</p>
-
-<p>To join a server with the mod, install the mod. Then do these steps:</p>
-<ol class="steps">
+<div class="columns setup">
+  <section id="multiplayer" class="prose">
+    <h2>Multiplayer</h2>
+    <p>You can play alone or join any server. Servers with Better 1.12.2 support the new blocks and biomes, Modern Terrain and <code>/locatebiome</code>.</p>
+    <p>To join one of these servers, install the same version of the mod and use the same two modern jars. If you run the server, follow the <a href="https://github.com/JWKNT/better-minecraft-1-12-2#readme">server setup instructions<span class="ui-link-arrow" aria-hidden="true"></span></a>.</p>
+    <ol class="steps">
 <li>Make a <code>better112/modern_mods</code> folder in the game folder, next to the <code>mods</code> folder.</li>
 <li>Put the same Minecraft client jar as the server in this folder. The tested version is the <a href="https://piston-data.mojang.com/v1/objects/d3bdf582a7fa723ce199f3665588dcfe6bf9aca8/client.jar">Minecraft 1.21.10 client jar</a>.</li>
 <li>Put the same Biomes O’ Plenty jar as the server in this folder. The tested version is <a href="https://cdn.modrinth.com/data/HXF82T3G/versions/jxUqRzSD/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar">BiomesOPlenty-forge-1.20.1-19.0.0.96.jar</a>.</li>
 <li>If the game used the mod with a different Minecraft version before, delete <code>better112/modern_worldgen.zip</code>.</li>
 <li>Start the game. Join the server from Multiplayer on the title screen.</li>
 </ol>
-
-<p>The jar contains no textures or data from Mojang or from other mods. The mod reads modern textures, blocks and terrain data from files that are already on the computer. These files are modern versions of Minecraft or of the mods, for example in another launcher instance. The mod converts them when the game starts.</p>
-
-</div>
-<ul class="features prose">
+    <h3>Where the files come from</h3>
+    <p>The mod contains no textures or data from Mojang or other mods. When the game starts, it converts textures, blocks and terrain data from newer versions on your computer. It can read these files from another launcher instance.</p>
+  </section>
+  <section id="features" class="prose">
+    <h2>Features</h2>
+    <ul class="features prose">
 <li><strong>Settings and frame rate.</strong> A video settings screen in the style of Sodium. Entity culling, smart leaves and dynamic lights. A frame cap in the background and after five minutes without input.</li>
 <li><strong>Textures.</strong> The textures of Minecraft 1.21. About 2,800 redrawn textures from the modern versions of 30 mods, for example Mekanism, Thermal, Applied Energistics 2, the Aether and Mystical Agriculture.</li>
 <li><strong>Worlds.</strong> The Modern Terrain world type, with the mountains, caves and climate of Minecraft 1.18 and later. Modern biomes and blocks, for example cherry groves, mangrove swamps, lush caves and geodes. 59 biomes from Biomes O’ Plenty 1.20.</li>
@@ -63,34 +71,44 @@
 <li><strong>Appearance.</strong> Menu background blur, Better Grass, falling leaves, fireflies, rain on water, clearer water and lava, glint settings, titles for biomes and dimensions, zoom with the mouse wheel and freelook.</li>
 <li><strong>Chat.</strong> Emotes, items in chat, timestamps, copy with a right click, and messages that stay when you close the chat.</li>
 </ul>
+  </section>
 </div>
 
-<section id="pictures" class="gallery" aria-label="Pictures">
-<figure><img src="assets/pictures/settings.jpg" width="1280" height="720" loading="lazy" alt="The video settings screen with page tabs and the Quality page open"><figcaption>The video settings screen</figcaption></figure>
-<figure><img src="assets/pictures/recipe-tree.jpg" width="1280" height="720" loading="lazy" alt="A recipe tree that shows the raw materials for an ME network"><figcaption>A recipe tree from JEI</figcaption></figure>
-<figure class="wide"><img src="assets/pictures/shaders.jpg" width="1600" height="463" loading="lazy" alt="A lake between forest hills: on the left without shaders, on the right with shadows, waves that show the land, and deeper color"><figcaption>Left: no shaders. Right: the Intense shaders.</figcaption></figure>
-<figure class="wide"><img src="assets/pictures/vanilla-textures.jpg" width="1600" height="473" loading="lazy" alt="The same blocks with the 1.12.2 textures on the left and the Minecraft 1.21 textures on the right"><figcaption>Left: the 1.12.2 textures. Right: the textures of Minecraft 1.21.</figcaption></figure>
-<figure class="wide"><img src="assets/pictures/mod-textures.jpg" width="1600" height="481" loading="lazy" alt="Two rows of Aether items: the 1.12.2 art above and the art of the modern Aether below"><figcaption>Aether items. Top: the 1.12.2 art. Bottom: the art of the modern Aether.</figcaption></figure>
-<figure><img src="assets/pictures/terrain.jpg" width="1280" height="720" loading="lazy" alt="Snowy peaks and green valleys in a Modern Terrain world"><figcaption>Modern Terrain</figcaption></figure>
-<figure><img src="assets/pictures/biomes-o-plenty.jpg" width="1280" height="720" loading="lazy" alt="A field of lavender between trees"><figcaption>A lavender field from Biomes O’ Plenty 1.20</figcaption></figure>
-<figure><img src="assets/pictures/lush-cave.jpg" width="1280" height="720" loading="lazy" alt="A cave with moss, vines and glow berries"><figcaption>A lush cave</figcaption></figure>
-<figure><img src="assets/pictures/dripstone-cave.jpg" width="1280" height="720" loading="lazy" alt="Pointed dripstone on the floor of a large cave"><figcaption>A dripstone cave</figcaption></figure>
-<figure><img src="assets/pictures/coral-reef.jpg" width="1280" height="720" loading="lazy" alt="Coral, sea pickles and seagrass on sand under water"><figcaption>Coral in a warm ocean</figcaption></figure>
-<figure><img src="assets/pictures/biome-title.jpg" width="1280" height="720" loading="lazy" alt="The words Cherry Grove at the top of the view, between cherry trees"><figcaption>The title for a biome when you go into it</figcaption></figure>
-<figure><img src="assets/pictures/falling-leaves.jpg" width="1280" height="720" loading="lazy" alt="Pink leaves that fall from cherry trees onto the grass"><figcaption>Falling leaves in a cherry grove</figcaption></figure>
-<figure><img src="assets/pictures/fireflies.jpg" width="1280" height="720" loading="lazy" alt="Small green lights over a pond and the trees of a swamp at night"><figcaption>Fireflies at night</figcaption></figure>
-<figure><img src="assets/pictures/rain-ripples.jpg" width="1280" height="720" loading="lazy" alt="Rain that makes rings on the water of a swamp"><figcaption>Rain on water</figcaption></figure>
-<figure><img src="assets/pictures/better-grass.jpg" width="1600" height="926" loading="lazy" alt="Grass steps with green sides instead of dirt sides"><figcaption>Better Grass</figcaption></figure>
-<figure><img src="assets/pictures/quests.jpg" width="1280" height="720" loading="lazy" alt="A quest window with tasks on the left and rewards on the right"><figcaption>Better Questing in the FTB Quests layout</figcaption></figure>
-<figure><img src="assets/pictures/chat.jpg" width="1280" height="720" loading="lazy" alt="Chat lines with small pictures for emotes and item names"><figcaption>Emotes and items in chat</figcaption></figure>
-<figure><img src="assets/pictures/command-suggestions.jpg" width="960" height="540" loading="lazy" alt="A list of commands that start with /g above the chat box"><figcaption>Command suggestions</figcaption></figure>
-<figure><img src="assets/pictures/equipment-compare.jpg" width="960" height="540" loading="lazy" alt="The tooltip of a diamond chestplate, with the tooltip of the equipped iron chestplate on its left"><figcaption>Equipment comparison</figcaption></figure>
-<figure><img src="assets/pictures/item-zoom.jpg" width="960" height="540" loading="lazy" alt="A large picture of a diamond sword on the left of the inventory"><figcaption>Item Zoom</figcaption></figure>
-<figure><img src="assets/pictures/death-coordinates.jpg" width="864" height="486" loading="lazy" alt="The death screen with the line Died at -576, 121, 1440 in Overworld"><figcaption>Death coordinates</figcaption></figure>
-<figure><img src="assets/pictures/game-mode-picker.jpg" width="864" height="486" loading="lazy" alt="A small window with four game mode icons and Survival Mode selected"><figcaption>The F3 + F4 game mode picker</figcaption></figure>
-<figure><img src="assets/pictures/menu-blur.jpg" width="1280" height="720" loading="lazy" alt="The inventory and JEI in front of a blurred cherry grove"><figcaption>Menu background blur</figcaption></figure>
-<figure><img src="assets/pictures/inventory.jpg" width="518" height="342" loading="lazy" alt="An inventory where rare items have a frame in their color and new items have a small star"><figcaption>Rarity borders and marks on new items</figcaption></figure>
-<figure><img src="assets/pictures/jei-search.jpg" width="518" height="342" loading="lazy" alt="The same inventory with iron items outlined and the other items dimmed"><figcaption>The JEI search “iron” in the inventory</figcaption></figure>
+<section id="pictures" aria-labelledby="pictures-heading">
+<h2 id="pictures-heading">Pictures</h2>
+<section class="gallery">
+<h3>Shaders and textures</h3>
+<figure class="wide"><a href="assets/pictures/shaders.jpg"><img src="assets/pictures/shaders.jpg" width="1600" height="463" loading="lazy" alt="A lake between forest hills: on the left without shaders, on the right with shadows, waves that show the land, and deeper color"></a><figcaption>Left: no shaders. Right: the Intense shaders.</figcaption></figure>
+<figure class="wide"><a href="assets/pictures/vanilla-textures.jpg"><img src="assets/pictures/vanilla-textures.jpg" width="1600" height="473" loading="lazy" alt="The same blocks with the 1.12.2 textures on the left and the Minecraft 1.21 textures on the right"></a><figcaption>Left: the 1.12.2 textures. Right: the textures of Minecraft 1.21.</figcaption></figure>
+<figure class="wide"><a href="assets/pictures/mod-textures.jpg"><img src="assets/pictures/mod-textures.jpg" width="1600" height="481" loading="lazy" alt="Two rows of Aether items: the 1.12.2 art above and the art of the modern Aether below"></a><figcaption>Aether items. Top: the 1.12.2 art. Bottom: the art of the modern Aether.</figcaption></figure>
+</section>
+<section class="gallery">
+<h3>Worlds</h3>
+<figure><a href="assets/pictures/biomes-o-plenty.jpg"><img src="assets/pictures/biomes-o-plenty.jpg" width="1280" height="720" loading="lazy" alt="A field of lavender between trees"></a><figcaption>A lavender field from Biomes O’ Plenty 1.20</figcaption></figure>
+<figure><a href="assets/pictures/lush-cave.jpg"><img src="assets/pictures/lush-cave.jpg" width="1280" height="720" loading="lazy" alt="A cave with moss, vines and glow berries"></a><figcaption>A lush cave</figcaption></figure>
+<figure><a href="assets/pictures/dripstone-cave.jpg"><img src="assets/pictures/dripstone-cave.jpg" width="1280" height="720" loading="lazy" alt="Pointed dripstone on the floor of a large cave"></a><figcaption>A dripstone cave</figcaption></figure>
+<figure><a href="assets/pictures/coral-reef.jpg"><img src="assets/pictures/coral-reef.jpg" width="1280" height="720" loading="lazy" alt="Coral, sea pickles and seagrass on sand under water"></a><figcaption>Coral in a warm ocean</figcaption></figure>
+<figure><a href="assets/pictures/biome-title.jpg"><img src="assets/pictures/biome-title.jpg" width="1280" height="720" loading="lazy" alt="The words Cherry Grove at the top of the view, between cherry trees"></a><figcaption>The title for a biome when you go into it</figcaption></figure>
+<figure><a href="assets/pictures/falling-leaves.jpg"><img src="assets/pictures/falling-leaves.jpg" width="1280" height="720" loading="lazy" alt="Pink leaves that fall from cherry trees onto the grass"></a><figcaption>Falling leaves in a cherry grove</figcaption></figure>
+<figure><a href="assets/pictures/fireflies.jpg"><img src="assets/pictures/fireflies.jpg" width="1280" height="720" loading="lazy" alt="Small green lights over a pond and the trees of a swamp at night"></a><figcaption>Fireflies at night</figcaption></figure>
+<figure><a href="assets/pictures/rain-ripples.jpg"><img src="assets/pictures/rain-ripples.jpg" width="1280" height="720" loading="lazy" alt="Rain that makes rings on the water of a swamp"></a><figcaption>Rain on water</figcaption></figure>
+<figure><a href="assets/pictures/better-grass.jpg"><img src="assets/pictures/better-grass.jpg" width="1600" height="926" loading="lazy" alt="Grass steps with green sides instead of dirt sides"></a><figcaption>Better Grass</figcaption></figure>
+</section>
+<section class="gallery">
+<h3>Settings and interface</h3>
+<figure><a href="assets/pictures/settings.jpg"><img src="assets/pictures/settings.jpg" width="1280" height="720" loading="lazy" alt="The video settings screen with page tabs and the Quality page open"></a><figcaption>The video settings screen</figcaption></figure>
+<figure><a href="assets/pictures/recipe-tree.jpg"><img src="assets/pictures/recipe-tree.jpg" width="1280" height="720" loading="lazy" alt="A recipe tree that shows the raw materials for an ME network"></a><figcaption>A recipe tree from JEI</figcaption></figure>
+<figure><a href="assets/pictures/quests.jpg"><img src="assets/pictures/quests.jpg" width="1280" height="720" loading="lazy" alt="A quest window with tasks on the left and rewards on the right"></a><figcaption>Better Questing in the FTB Quests layout</figcaption></figure>
+<figure><a href="assets/pictures/chat.jpg"><img src="assets/pictures/chat.jpg" width="1280" height="720" loading="lazy" alt="Chat lines with small pictures for emotes and item names"></a><figcaption>Emotes and items in chat</figcaption></figure>
+<figure><a href="assets/pictures/command-suggestions.jpg"><img src="assets/pictures/command-suggestions.jpg" width="960" height="540" loading="lazy" alt="A list of commands that start with /g above the chat box"></a><figcaption>Command suggestions</figcaption></figure>
+<figure><a href="assets/pictures/equipment-compare.jpg"><img src="assets/pictures/equipment-compare.jpg" width="960" height="540" loading="lazy" alt="The tooltip of a diamond chestplate, with the tooltip of the equipped iron chestplate on its left"></a><figcaption>Equipment comparison</figcaption></figure>
+<figure><a href="assets/pictures/item-zoom.jpg"><img src="assets/pictures/item-zoom.jpg" width="960" height="540" loading="lazy" alt="A large picture of a diamond sword on the left of the inventory"></a><figcaption>Item Zoom</figcaption></figure>
+<figure><a href="assets/pictures/death-coordinates.jpg"><img src="assets/pictures/death-coordinates.jpg" width="864" height="486" loading="lazy" alt="The death screen with the line Died at -576, 121, 1440 in Overworld"></a><figcaption>Death coordinates</figcaption></figure>
+<figure><a href="assets/pictures/game-mode-picker.jpg"><img src="assets/pictures/game-mode-picker.jpg" width="864" height="486" loading="lazy" alt="A small window with four game mode icons and Survival Mode selected"></a><figcaption>The F3 + F4 game mode picker</figcaption></figure>
+<figure><a href="assets/pictures/menu-blur.jpg"><img src="assets/pictures/menu-blur.jpg" width="1280" height="720" loading="lazy" alt="The inventory and JEI in front of a blurred cherry grove"></a><figcaption>Menu background blur</figcaption></figure>
+<figure><a href="assets/pictures/inventory.jpg"><img src="assets/pictures/inventory.jpg" width="518" height="342" loading="lazy" alt="An inventory where rare items have a frame in their color and new items have a small star"></a><figcaption>Rarity borders and marks on new items</figcaption></figure>
+<figure><a href="assets/pictures/jei-search.jpg"><img src="assets/pictures/jei-search.jpg" width="518" height="342" loading="lazy" alt="The same inventory with iron items outlined and the other items dimmed"></a><figcaption>The JEI search “iron” in the inventory</figcaption></figure>
+</section>
 </section>
 </main>
 
