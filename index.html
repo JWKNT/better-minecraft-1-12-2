@@ -16,7 +16,9 @@
 <link rel="icon" href="assets/favicon.png" type="image/png">
 <script src="https://jehlp.net/site-theme/v2/theme.js?v=20261009-reading-folio"></script>
 <link rel="stylesheet" href="https://jehlp.net/site-theme/v2/base.css?v=20261108-justify">
-<link rel="stylesheet" href="assets/page.css?v=20261225">
+<link rel="stylesheet" href="https://jehlp.net/site-theme/v2/components.css">
+<link rel="stylesheet" href="assets/page.css?v=20261225b">
+<script defer src="assets/pictures.js"></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the page</a>
@@ -36,10 +38,10 @@
 <main id="main" class="page">
 <div class="columns introduction">
   <div class="prose">
-    <p>Better 1.12.2 brings modern Minecraft terrain, textures and video settings to older modpacks. It began with Divine Journey 2 and works with other Minecraft 1.12.2 packs. Each integration runs only if you have the corresponding mod.</p>
+    <p>Better 1.12.2 adds modern terrain, textures and video settings to Minecraft 1.12.2. It began with Divine Journey 2 and works with other modpacks. Each integration runs only if you have the corresponding mod.</p>
 
-    <p>Use Forge 14.23.5.2860 or later. Put the Better 1.12.2 jar in the game’s <code>mods</code> folder. You can adjust each feature in Video Settings.</p>
-    <a class="download" href="https://github.com/JWKNT/better-minecraft-1-12-2/releases/latest/download/better112-0.1.7.jar">Download <code>better112-0.1.7.jar</code></a>
+    <p>Put the jar in the game’s <code>mods</code> folder. Open Video Settings to adjust each feature.</p>
+    <div class="install"><a class="download" href="https://github.com/JWKNT/better-minecraft-1-12-2/releases/latest/download/better112-0.1.7.jar">Download <code>better112-0.1.7.jar</code></a><span>Requires Forge 14.23.5.2860 or later</span></div>
   </div>
   <figure><a href="assets/pictures/terrain.jpg"><img src="assets/pictures/terrain.jpg" width="1280" height="720" alt="Snowy peaks and green valleys in a Modern Terrain world"></a><figcaption>Modern Terrain</figcaption></figure>
 </div>
@@ -50,7 +52,7 @@
     <p>You can play alone or join any server. Servers with Better 1.12.2 support the new blocks and biomes, Modern Terrain and <code>/locatebiome</code>.</p>
     <p>To join one of these servers, install the same version of the mod and use the same two modern jars. If you run the server, follow the <a href="https://github.com/JWKNT/better-minecraft-1-12-2#readme">server setup instructions<span class="ui-link-arrow" aria-hidden="true"></span></a>.</p>
     <ol class="steps">
-<li>Make a <code>better112/modern_mods</code> folder in the game folder, next to the <code>mods</code> folder.</li>
+<li>In the game folder, make a <code>better112/modern_mods</code> folder next to <code>mods</code>.</li>
 <li>Put the same Minecraft client jar as the server in this folder. The tested version is the <a href="https://piston-data.mojang.com/v1/objects/d3bdf582a7fa723ce199f3665588dcfe6bf9aca8/client.jar">Minecraft 1.21.10 client jar</a>.</li>
 <li>Put the same Biomes O’ Plenty jar as the server in this folder. The tested version is <a href="https://cdn.modrinth.com/data/HXF82T3G/versions/jxUqRzSD/BiomesOPlenty-forge-1.20.1-19.0.0.96.jar">BiomesOPlenty-forge-1.20.1-19.0.0.96.jar</a>.</li>
 <li>If the game used the mod with a different Minecraft version before, delete <code>better112/modern_worldgen.zip</code>.</li>
@@ -58,33 +60,33 @@
 </ol>
     <h3>Where the files come from</h3>
     <p>The mod contains no textures or data from Mojang or other mods. When the game starts, it converts textures, blocks and terrain data from newer versions on your computer. It can read these files from another launcher instance.</p>
+    <figure><a href="assets/pictures/biomes-o-plenty.jpg"><img src="assets/pictures/biomes-o-plenty.jpg" width="1280" height="720" loading="lazy" alt="A field of lavender between trees"></a><figcaption>A lavender field from Biomes O’ Plenty 1.20</figcaption></figure>
   </section>
   <section id="features" class="prose">
     <h2>Features</h2>
     <ul class="features prose">
-<li><strong>Settings and frame rate.</strong> A video settings screen in the style of Sodium. Entity culling, smart leaves and dynamic lights. A frame cap in the background and after five minutes without input.</li>
-<li><strong>Textures.</strong> The textures of Minecraft 1.21. About 2,800 redrawn textures from the modern versions of 30 mods, for example Mekanism, Thermal, Applied Energistics 2, the Aether and Mystical Agriculture.</li>
-<li><strong>Worlds.</strong> The Modern Terrain world type, with the mountains, caves and climate of Minecraft 1.18 and later. Modern biomes and blocks, for example cherry groves, mangrove swamps, lush caves and geodes. 59 biomes from Biomes O’ Plenty 1.20.</li>
-<li><strong>Recipes and quests.</strong> A recipe tree for each item in JEI. Bookmarks for recipes. JEI search in open inventories. The FTB Quests layout for Better Questing.</li>
-<li><strong>Interface.</strong> Command suggestions, the newer F3 keys, search on the Controls and Select World screens, equipment comparison, rarity borders, Item Zoom, marks on new items, durability warnings and death coordinates.</li>
-<li><strong>Shaders.</strong> The mod has its own shaders. You do not need a shader pack or OptiFine. Light: warm sunlight, blue shade, plants that move in the wind, waves on water and a soft glow. Intense: also shadows from the sun, light shafts, water that shows the land around it, and deeper color. In Divine Journey 2, Light decreased the frame rate by approximately 1% and Intense by approximately 10%.</li>
-<li><strong>Appearance.</strong> Menu background blur, Better Grass, falling leaves, fireflies, rain on water, clearer water and lava, glint settings, titles for biomes and dimensions, zoom with the mouse wheel and freelook.</li>
-<li><strong>Chat.</strong> Emotes, items in chat, timestamps, copy with a right click, and messages that stay when you close the chat.</li>
+<li><strong><a href="#interface">Settings and frame rate</a></strong> The video settings screen follows the layout of Sodium. You can use entity culling, smart leaves and dynamic lights. The frame rate decreases in the background or after five minutes without input.</li>
+<li><strong><a href="#textures">Textures</a></strong> The textures of Minecraft 1.21. About 2,800 redrawn textures from the modern versions of 30 mods, for example Mekanism, Thermal, Applied Energistics 2, the Aether and Mystical Agriculture.</li>
+<li><strong><a href="#worlds">Worlds</a></strong> The Modern Terrain world type, with the mountains, caves and climate of Minecraft 1.18 and later. Modern biomes and blocks, for example cherry groves, mangrove swamps, lush caves and geodes. 59 biomes from Biomes O’ Plenty 1.20.</li>
+<li><strong><a href="#interface">Recipes and quests</a></strong> A recipe tree for each item in JEI. Bookmarks for recipes. JEI search in open inventories. The FTB Quests layout for Better Questing.</li>
+<li><strong><a href="#interface">Interface</a></strong> Command suggestions, the newer F3 keys, search on the Controls and Select World screens, equipment comparison, rarity borders, Item Zoom, marks on new items, durability warnings and death coordinates.</li>
+<li><strong><a href="#textures">Shaders</a></strong> The mod has its own shaders. You do not need a shader pack or OptiFine. Light adds warm sunlight, blue shade, wind in the plants, waves and a soft glow. Intense also adds shadows, light shafts, reflections on water and deeper color. In Divine Journey 2, Light decreased the frame rate by approximately 1% and Intense by approximately 10%.</li>
+<li><strong><a href="#worlds">Appearance</a></strong> Menu background blur, Better Grass, falling leaves, fireflies, rain on water, clearer water and lava, glint settings, titles for biomes and dimensions, zoom with the mouse wheel and freelook.</li>
+<li><strong><a href="#interface">Chat</a></strong> Emotes, items in chat, timestamps, copy with a right click, and messages that stay when you close the chat.</li>
 </ul>
   </section>
 </div>
 
 <section id="pictures" aria-labelledby="pictures-heading">
 <h2 id="pictures-heading">Pictures</h2>
-<section class="gallery">
+<section class="gallery" id="textures">
 <h3>Shaders and textures</h3>
-<figure class="wide"><a href="assets/pictures/shaders.jpg"><img src="assets/pictures/shaders.jpg" width="1600" height="463" loading="lazy" alt="A lake between forest hills: on the left without shaders, on the right with shadows, waves that show the land, and deeper color"></a><figcaption>Left: no shaders. Right: the Intense shaders.</figcaption></figure>
-<figure class="wide"><a href="assets/pictures/vanilla-textures.jpg"><img src="assets/pictures/vanilla-textures.jpg" width="1600" height="473" loading="lazy" alt="The same blocks with the 1.12.2 textures on the left and the Minecraft 1.21 textures on the right"></a><figcaption>Left: the 1.12.2 textures. Right: the textures of Minecraft 1.21.</figcaption></figure>
+<figure class="wide"><a href="assets/pictures/shaders.jpg"><img src="assets/pictures/shaders.jpg" width="1600" height="463" loading="lazy" alt="A lake between forest hills: on the left without shaders, on the right with shadows, waves that show the land, and deeper color"></a><figcaption>The same lake without shaders (left) and with Intense shaders (right).</figcaption></figure>
+<figure class="wide"><a href="assets/pictures/vanilla-textures.jpg"><img src="assets/pictures/vanilla-textures.jpg" width="1600" height="473" loading="lazy" alt="The same blocks with the 1.12.2 textures on the left and the Minecraft 1.21 textures on the right"></a><figcaption>Textures from Minecraft 1.12.2 (left) and 1.21 (right).</figcaption></figure>
 <figure class="wide"><a href="assets/pictures/mod-textures.jpg"><img src="assets/pictures/mod-textures.jpg" width="1600" height="481" loading="lazy" alt="Two rows of Aether items: the 1.12.2 art above and the art of the modern Aether below"></a><figcaption>Aether items. Top: the 1.12.2 art. Bottom: the art of the modern Aether.</figcaption></figure>
 </section>
-<section class="gallery">
+<section class="gallery" id="worlds">
 <h3>Worlds</h3>
-<figure><a href="assets/pictures/biomes-o-plenty.jpg"><img src="assets/pictures/biomes-o-plenty.jpg" width="1280" height="720" loading="lazy" alt="A field of lavender between trees"></a><figcaption>A lavender field from Biomes O’ Plenty 1.20</figcaption></figure>
 <figure><a href="assets/pictures/lush-cave.jpg"><img src="assets/pictures/lush-cave.jpg" width="1280" height="720" loading="lazy" alt="A cave with moss, vines and glow berries"></a><figcaption>A lush cave</figcaption></figure>
 <figure><a href="assets/pictures/dripstone-cave.jpg"><img src="assets/pictures/dripstone-cave.jpg" width="1280" height="720" loading="lazy" alt="Pointed dripstone on the floor of a large cave"></a><figcaption>A dripstone cave</figcaption></figure>
 <figure><a href="assets/pictures/coral-reef.jpg"><img src="assets/pictures/coral-reef.jpg" width="1280" height="720" loading="lazy" alt="Coral, sea pickles and seagrass on sand under water"></a><figcaption>Coral in a warm ocean</figcaption></figure>
@@ -94,7 +96,7 @@
 <figure><a href="assets/pictures/rain-ripples.jpg"><img src="assets/pictures/rain-ripples.jpg" width="1280" height="720" loading="lazy" alt="Rain that makes rings on the water of a swamp"></a><figcaption>Rain on water</figcaption></figure>
 <figure><a href="assets/pictures/better-grass.jpg"><img src="assets/pictures/better-grass.jpg" width="1600" height="926" loading="lazy" alt="Grass steps with green sides instead of dirt sides"></a><figcaption>Better Grass</figcaption></figure>
 </section>
-<section class="gallery">
+<section class="gallery" id="interface">
 <h3>Settings and interface</h3>
 <figure><a href="assets/pictures/settings.jpg"><img src="assets/pictures/settings.jpg" width="1280" height="720" loading="lazy" alt="The video settings screen with page tabs and the Quality page open"></a><figcaption>The video settings screen</figcaption></figure>
 <figure><a href="assets/pictures/recipe-tree.jpg"><img src="assets/pictures/recipe-tree.jpg" width="1280" height="720" loading="lazy" alt="A recipe tree that shows the raw materials for an ME network"></a><figcaption>A recipe tree from JEI</figcaption></figure>
@@ -111,5 +113,16 @@
 </section>
 </section>
 </main>
+
+<dialog class="ui-dialog" id="picture-viewer" aria-label="Picture viewer">
+  <div class="picture-tools">
+    <button type="button" data-previous aria-label="Previous picture">←</button>
+    <button type="button" data-next aria-label="Next picture">→</button>
+    <span aria-live="polite" id="picture-caption"></span>
+    <a data-full>Full size</a>
+    <form method="dialog"><button autofocus>Close</button></form>
+  </div>
+  <img alt="">
+</dialog>
 
 </body></html>
