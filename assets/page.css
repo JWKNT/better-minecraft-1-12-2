@@ -45,9 +45,13 @@ h2 { margin: 0 0 1.2rem; }
 .features strong a:hover { text-decoration-color: currentColor; }
 .features li { border-bottom: 1px solid var(--line); padding-bottom: .85rem; line-height: 1.53; }
 .features li:last-child { border-bottom: none; }
+.feature-sample { display: none; }
 @container (min-width: 32rem) {
   .features li { display: grid; grid-template-columns: 7.25rem minmax(0, 1fr); column-gap: 1.25rem; }
   .features strong { text-wrap: balance; }
+  .feature-sample { display: block; margin-top: .55rem; }
+  .feature-sample img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); }
+  .feature-sample:is(:hover, :focus-visible) img { border-color: var(--blue); }
 }
 
 .steps { margin-block: 1.25rem 1.5rem; padding-left: 2rem; list-style-type: decimal-leading-zero; }

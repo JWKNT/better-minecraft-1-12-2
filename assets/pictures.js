@@ -49,7 +49,7 @@
     caption.textContent = link.closest('figure').querySelector('figcaption').textContent;
   }
 
-  pictures.forEach((link, index) => {
+  function bindViewer(link, index) {
     link.setAttribute('aria-haspopup', 'dialog');
     link.addEventListener('click', event => {
       if (event.button || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
@@ -58,7 +58,22 @@
       viewer.showModal();
       centerPicture();
     });
-  });
+  }
+  pictures.forEach(bindViewer);
+
+  // Reuse the gallery's images and captions. The feature names still jump
+  // to each group, and samples open that exact picture in the same viewer.
+  for (const heading of document.querySelectorAll('.features [data-sample]')) {
+    const index = pictures.findIndex(link => link.href.endsWith('/' + heading.dataset.sample + '.jpg'));
+    if (index < 0) continue;
+    const original = pictures[index];
+    const sample = original.cloneNode(true);
+    sample.className = 'feature-sample';
+    sample.setAttribute('aria-label', original.closest('figure').querySelector('figcaption').textContent);
+    bindViewer(sample, index);
+    heading.append(sample);
+  }
+
   new ResizeObserver(centerPicture).observe(strip);
   viewer.querySelector('[data-previous]').addEventListener('click', () => show(current - 1));
   viewer.querySelector('[data-next]').addEventListener('click', () => show(current + 1));
