@@ -87,8 +87,28 @@ figcaption::before { content: ""; width: 1.25rem; flex: none; border-top: 1px so
 .picture-tools a { margin-inline-start: auto; white-space: nowrap; }
 .picture-tools [data-previous], .picture-tools [data-next] { font: 1.25rem/1 var(--mono); }
 #picture-caption { margin-inline: .5rem; font: 1rem/1.35 var(--serif); }
-#picture-viewer img { display: block; width: 100%; height: auto; max-height: calc(100dvh - 7rem); object-fit: contain; background: var(--surface); }
+#picture-viewer > img { display: block; width: 100%; height: auto; max-height: calc(100dvh - 7rem); object-fit: contain; background: var(--surface); }
 body:has(#picture-viewer[open]) { overflow: hidden; }
 @media (max-width: 50rem) {
   #picture-caption { order: 1; flex-basis: 100%; margin: 0; }
+}
+
+.picture-strip { display: none; }
+@media screen and (min-width: 60rem) and (min-height: 39rem) {
+  #picture-viewer > img { height: min(54vw, calc(100dvh - 13rem)); }
+  .picture-strip {
+    display: flex;
+    position: relative;
+    gap: .6rem;
+    padding: .8rem;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    border-top: 1px solid var(--line);
+  }
+  .picture-strip button { flex: none; padding: 0; border: 0; background: transparent; }
+  .picture-strip img { display: block; width: auto; height: 3.5rem; }
+  .picture-strip button[aria-current] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--blue); }
+  .picture-strip button:focus-visible { outline-offset: 5px; }
+  .picture-strip button:not([aria-current]):not(:hover) { opacity: .72; }
 }
