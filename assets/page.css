@@ -63,6 +63,13 @@ h2 { margin: 0 0 1.2rem; }
 @media (min-width: 68rem) {
   #worlds { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
+/* The shader comparison spans both texture samples. A viewer can compare
+   all three without losing the original, full-resolution image links. */
+@media screen and (min-width: 66rem) {
+  #textures { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #textures .wide + .wide { grid-column: auto; }
+  #textures .wide + .wide img { aspect-ratio: 1600 / 481; object-fit: contain; }
+}
 .gallery + .gallery { margin-top: 2rem; }
 .gallery h3, .gallery .wide { grid-column: 1 / -1; }
 .gallery h3 { margin: 0; padding-bottom: .5rem; border-bottom: 1px solid var(--line); }
